@@ -1,0 +1,159 @@
+/* ================= RESET ================= */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  animation:none !important;
+  transition:none !important;
+}
+
+/* ================= BODY ================= */
+body{
+  font-family:"Georgia", serif;
+  background:
+    linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+    url("image1.jpg");
+  background-size:cover;
+  background-position:center;
+  background-attachment:fixed;
+  color:#f3f4f6;
+  margin:0;
+}
+
+/* ================= TITLE (FOOD NAME) ================= */
+header{
+  width:100vw;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+
+  font-size:clamp(20px, 9vw, 80px);
+  font-weight:900;
+  letter-spacing:2px;
+  padding:70px 20px 40px;
+
+  background:linear-gradient(90deg, #ffcc70, #ff4e50, #8e2de2);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+
+  text-transform:capitalize;
+}
+
+/* ================= SEARCH BAR ================= */
+.search-bar{
+  width:100%;
+  padding:20px;
+  display:flex;
+  justify-content:center;
+  gap:10px;
+}
+
+.search-bar input{
+  width:70%;
+  max-width:600px;
+  padding:14px;
+  font-size:16px;
+  border:none;
+  border-radius:6px;
+  outline:none;
+  color:#111;
+}
+
+.search-bar button{
+  padding:14px 24px;
+  background:#5a67d8;
+  color:#ffffff;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+/* ================= LOADER ================= */
+#loader{
+  display:none;
+  text-align:center;
+  padding:40px;
+  color:#e5e7eb;
+}
+
+.spinner{
+  width:50px;
+  height:50px;
+  border:6px solid rgba(255,255,255,0.3);
+  border-top:6px solid #ffffff;
+  border-radius:50%;
+}
+
+/* ================= CONTENT ================= */
+#content{
+  display:none;
+  width:100%;
+  padding:40px 5vw;
+}
+
+/* ================= SECTIONS (LINES ONLY) ================= */
+.section{
+  width:100%;
+  margin:50px 0;
+  padding:0;
+  border-top:1px solid rgba(255,255,255,0.35);
+  border-bottom:1px solid rgba(255,255,255,0.35);
+}
+
+/* Section titles */
+.section h2{
+  margin:20px 0 10px;
+  font-size:clamp(22px, 3vw, 32px);
+  color:#ffd166;
+  text-shadow:0 2px 6px rgba(0,0,0,0.7);
+}
+
+/* Paragraphs */
+.section p{
+  font-size:clamp(16px, 1.6vw, 18px);
+  line-height:1.8;
+  color:#01060f;
+}
+
+/* Lists */
+.section ul{
+  padding-left:20px;
+}
+
+.section li{
+  font-size:clamp(16px, 1.6vw, 18px);
+  line-height:1.7;
+  color:#d1d5db;
+}
+
+/* Small text */
+.section span{
+  color:#cbd5f5;
+}
+
+/* ================= FOOTER ================= */
+footer{
+  width:100%;
+  text-align:center;
+  padding:30px 20px;
+  font-size:14px;
+  color:#cbd5e1;
+  text-shadow:0 1px 4px rgba(0,0,0,0.7);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width:768px){
+  #content{
+    padding:30px 20px;
+  }
+
+  .search-bar{
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .search-bar input{
+    width:100%;
+  }
+}
